@@ -13,10 +13,7 @@ export default function ThemeButton() {
         right: 20,
         padding: "10px 18px",
         borderRadius: "10px",
-        zIndex: 9999,
-        background: "transparent",
-        boxShadow: "none",
-        transition: "none",
+        zIndex: 100,
       }}
     >
       {dark ? "☀️ Claro" : "🌙 Oscuro"}
