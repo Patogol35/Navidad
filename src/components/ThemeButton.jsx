@@ -9,14 +9,22 @@ export default function ThemeButton() {
       onClick={toggleTheme}
       style={{
         position: "fixed",
-        bottom: 20,
-        right: 20,
+        bottom: "20px",
+        right: "20px",
         padding: "10px 18px",
         borderRadius: "10px",
-        zIndex: 100,
+        border: "none",
+        cursor: "pointer",
+        zIndex: 9999,
+        fontSize: "15px",
+        fontWeight: "600",
+        background: dark ? "#ffffff" : "#222222",
+        color: dark ? "#222222" : "#ffffff",
+        boxShadow: "0 4px 12px rgba(0, 0, 0, 0.25)",
       }}
     >
       {dark ? "☀️ Claro" : "🌙 Oscuro"}
     </button>
   );
 }
+
