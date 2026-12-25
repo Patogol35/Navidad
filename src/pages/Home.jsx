@@ -50,7 +50,7 @@ export default function Home() {
 
           {/* SUBTÍTULO */}
           <h2 className="subtitle">
-            y un próspero 2026
+            y un próspero 2027
           </h2>
 
           <p className="message">Les desea</p>
