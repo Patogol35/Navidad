@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import NewYear from "./pages/NewYear";
 import SnowCSS from "./components/SnowCSS";
 import SnowCanvas from "./components/SnowCanvas";
+import ThemeButton from "./components/ThemeButton";
 import { ThemeProvider } from "./context/ThemeContext";
 
 export default function App() {
@@ -14,6 +15,8 @@ export default function App() {
 
         {/* ❄️ Nieve optimizada según dispositivo */}
         {isMobile ? <SnowCSS /> : <SnowCanvas />}
+
+        <ThemeButton />
 
         <Routes>
           <Route path="/" element={<Home />} />
